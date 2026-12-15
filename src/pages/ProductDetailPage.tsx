@@ -363,7 +363,7 @@ export default function ProductDetailPage() {
                   </div>
                 )}
                 <div className="absolute top-4 right-4 flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-[#F0FDF4] border border-[#BBF7D0] text-[11px] font-bold text-[#16a34a]">
-                  <Check className="w-3 h-3" strokeWidth={3} /> IN STOCK
+                  <Check className="w-3 h-3" strokeWidth={3} /> AVAILABLE
                 </div>
               </div>
             </div>
