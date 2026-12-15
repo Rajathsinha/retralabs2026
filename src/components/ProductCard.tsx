@@ -83,7 +83,7 @@ export default function ProductCard({ product }: ProductCardProps) {
               )}
             </div>
           ) : (
-            <p className="text-[#D0D5DD] text-[13px] font-medium">Available</p>
+            <p className="text-[#D0D5DD] text-[13px] font-medium">Out of stock</p>
           )}
         </div>
 
